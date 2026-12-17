@@ -1,0 +1,201 @@
+Documento fittizio per esercitazione – AuroraForma
+
+TRASCRIZIONE AUTOMATICA DELLA RIUNIONE
+Oggetto: Gestionale assistenza – raccolta esigenze
+Data: giovedì 26 novembre 2026, 10:00–10:07 (sala riunioni ACME e videochiamata)
+Partecipanti:
+  Marta Galli – ACME Srl, responsabile assistenza
+  Luca Bassi – ACME Srl, capo squadra tecnici (in videochiamata dal furgone)
+  Sara Neri – ACME Srl, amministrazione
+  Davide Riva – ACME Srl, sviluppo software
+La trascrizione è generata in automatico e non è stata corretta.
+
+[00:00:03] Davide Riva: Allora, iniziamo. L'idea è capire bene cosa vi serve
+prima di scrivere la specifica. Marta, la tua mail l'ho letta, parto da lì.
+
+[00:00:12] Marta Galli: Sì. Il problema grosso sono le chiamate. Oggi il
+cliente chiama me, o chiama direttamente il tecnico sul cellulare, e io non
+lo so. Poi mi ritrovo il rapportino una settimana dopo.
+
+[00:00:24] Davide Riva: Quindi la chiamata la registra solo l'ufficio, o anche
+il tecnico?
+
+[00:00:28] Marta Galli: Tutte e due. Se chiamano il tecnico, la deve poter
+inserire lui.
+
+[00:00:33] Luca Bassi: Sì, però mentre guido non inserisco niente, eh.
+
+[00:00:36] Marta Galli: La inserisci quando ti fermi.
+
+[00:00:39] Davide Riva: Ok. I tempi. Sui fermi impianto nelle condizioni c'è
+scritto otto ore lavorative.
+
+[00:00:45] Marta Galli: Sì, ma ai clienti alimentari abbiamo detto quattro ore.
+Kappa, Alfa Conserve... A voce, però. Non è nei contratti.
+
+[00:00:53] Davide Riva: Quindi il sistema deve conoscere due tempi diversi a
+seconda del cliente?
+
+[00:00:57] Marta Galli: Eh, sì. Anzi, facciamo che ogni cliente ha il suo. Così
+siamo tranquilli.
+
+[00:01:02] Davide Riva: E quando il tempo sta per scadere cosa deve succedere?
+
+[00:01:06] Marta Galli: Deve avvisare. Me, e il tecnico più vicino.
+
+[00:01:10] Davide Riva: Il più vicino come lo sappiamo?
+
+[00:01:13] Marta Galli: Con il GPS del telefono, no? Vorrei vedere sulla mappa
+dove sono i ragazzi.
+
+[00:01:18] Luca Bassi: Ehm... su questa cosa i ragazzi non saranno contenti.
+Già ne abbiamo parlato con il sindacato per i furgoni.
+
+[00:01:25] Davide Riva: Questo lo segno come punto da verificare, con chi si
+occupa di privacy.
+
+[00:01:30] Davide Riva: Luca, il telefono o il tablet?
+
+[00:01:33] Luca Bassi: Telefono. Il tablet non lo porta nessuno, l'ho scritto
+anche negli appunti.
+
+[00:01:37] Marta Galli: Però abbiamo comprato sei tablet a settembre.
+
+[00:01:40] Luca Bassi: E sono in ufficio, nell'armadio. Te lo dico io.
+
+[00:01:44] Davide Riva: Che telefoni avete?
+
+[00:01:46] Luca Bassi: Quelli aziendali, sono tutti Android. Io però uso il mio
+iPhone, e anche Matteo.
+
+[00:01:52] Davide Riva: Ok. E il campo? Marta, nella mail scrivevi che non sai
+se deve funzionare senza internet.
+
+[00:01:58] Luca Bassi: Deve. Nelle celle frigo di Kappa non prende niente, alla
+Rho Laterizi sotto il capannone neanche. Se l'app non va senza rete, non la
+usiamo.
+
+[00:02:08] Marta Galli: Ma tanto poi esci e si sincronizza, no?
+
+[00:02:11] Luca Bassi: Sì, se lo fa da sola. Io non mi ricordo di premere
+«sincronizza».
+
+[00:02:16] Davide Riva: Chiaro. Sara, la parte delle fatture.
+
+[00:02:19] Sara Neri: Allora, per me l'importante è avere a fine mese per ogni
+cliente le ore, il viaggio e i ricambi, giusti. Oggi li ricopio a mano
+dall'Excel e sbaglio. Le ore le fatturiamo a mezz'ora, arrotondando per
+eccesso.
+
+[00:02:33] Luca Bassi: Noi le segniamo a quarti d'ora però.
+
+[00:02:36] Sara Neri: Va bene, le segnate come volete, l'arrotondamento lo fa il
+programma. Poi il sabato ha la tariffa diversa, e oggi me ne accorgo solo se
+qualcuno lo scrive nelle note.
+
+[00:02:46] Davide Riva: Le fatture le fa il gestionale?
+
+[00:02:48] Sara Neri: No, no, le fatture restano nel nostro programma di
+contabilità. Mi serve un file da importare. Il tracciato lo chiedo al
+fornitore, ve lo mando.
+
+[00:02:56] Davide Riva: Ok, lo aspetto. Il rapportino firmato?
+
+[00:02:59] Sara Neri: Il cliente lo deve ricevere in PDF, firmato. Secondo me
+deve partire il giorno stesso, appena il tecnico chiude.
+
+[00:03:05] Marta Galli: Le condizioni dicono due giorni.
+
+[00:03:07] Sara Neri: Sì, ma se c'è il sistema perché aspettare? I clienti si
+lamentano che lo ricevono dopo una settimana.
+
+[00:03:13] Davide Riva: A chi va il PDF? Al referente?
+
+[00:03:16] Marta Galli: Al referente, e a volte anche all'amministrazione del
+cliente. Dipende dal cliente.
+
+[00:03:21] Davide Riva: Foto. Luca, nei tuoi appunti volete fare le foto.
+
+[00:03:25] Luca Bassi: Sì, prima e dopo. Le alleghiamo al rapportino.
+
+[00:03:29] Marta Galli: Però attenzione, alcuni non vogliono. Tau Farmaceutici
+per esempio le foto in reparto le vieta. E Kappa ci ha chiesto di non
+riprendere le persone.
+
+[00:03:38] Davide Riva: Quindi un'impostazione per cliente: foto sì o no.
+
+[00:03:41] Marta Galli: Sì, qualcosa del genere.
+
+[00:03:43] Davide Riva: Ricambi. Volete gestire il magazzino?
+
+[00:03:46] Luca Bassi: Almeno sapere cosa c'è nel furgone.
+
+[00:03:49] Marta Galli: No, il magazzino no, per ora. Segniamo cosa si monta,
+per la fattura e per lo storico. Il magazzino lo facciamo dopo.
+
+[00:03:56] Luca Bassi: Va be'.
+
+[00:03:58] Davide Riva: Le manutenzioni programmate. Due visite l'anno, giusto?
+
+[00:04:02] Marta Galli: Sì, due l'anno per ogni impianto con il contratto. Il
+sistema deve proporre le date, e io le concordo con il cliente. Avvisi
+automatici, come ti ho scritto.
+
+[00:04:11] Davide Riva: Avvisi a chi, e quando?
+
+[00:04:14] Marta Galli: A me, un po' prima. E al cliente? Non lo so, forse sì.
+Vediamo.
+
+[00:04:19] Davide Riva: Dati. Gli impianti sono nel vecchio programma?
+
+[00:04:23] Marta Galli: Sì, ti ho mandato l'estratto. Sono duecentoquattordici,
+ma ci sono doppioni e qualcuno che non esiste più. I clienti sono scritti in
+tutti i modi.
+
+[00:04:32] Sara Neri: E i codici cliente giusti sono quelli della contabilità.
+Quelli sono puliti.
+
+[00:04:36] Davide Riva: Ok, quindi l'anagrafica clienti viene dalla contabilità.
+E l'Excel degli interventi lo importiamo?
+
+[00:04:41] Marta Galli: Quello di quest'anno sì, lo storico. Gli anni prima no,
+sono su carta.
+
+[00:04:46] Davide Riva: Chi usa il sistema? Voi tre, i tecnici...
+
+[00:04:50] Marta Galli: Io, i tecnici, Sara. Roberto vuole vedere i numeri, una
+pagina con quanti interventi e quanti fuori tempo. E un domani magari anche i
+clienti, per vedere i loro interventi. Ma non adesso.
+
+[00:05:02] Davide Riva: Ok, i clienti fuori, per ora. Ultima cosa: le
+scadenze. Roberto scrive trentun marzo.
+
+[00:05:07] Marta Galli: Sì. Ad aprile partono le visite di primavera.
+
+[00:05:10] Davide Riva: Il budget venticinquemila euro e niente abbonamenti.
+Però se l'app deve stare su un server da qualche parte, un costo mensile c'è.
+
+[00:05:18] Marta Galli: Questo parlalo con Roberto, io non lo so.
+
+[00:05:21] Luca Bassi: E i ragazzi quando li formate? A marzo siamo pieni.
+
+[00:05:25] Davide Riva: Lo mettiamo tra le domande. Allora riassumo: chiamate
+dall'ufficio e dal tecnico, tempi per cliente, app su telefono Android e
+iPhone che va senza rete, rapportino con firma e PDF al cliente, foto solo
+dove il cliente le permette, ricambi montati senza magazzino, visite
+programmate, file per la contabilità, pagina con i numeri per la direzione.
+Aperti: GPS, tempi di invio del PDF, avvisi delle visite, tracciato della
+contabilità, costi del server, formazione.
+
+[00:05:52] Marta Galli: Sì. Ah, e deve essere semplice.
+
+[00:05:55] Davide Riva: Semplice quanto? Mi serve un numero.
+
+[00:05:58] Luca Bassi: Due minuti per chiudere un intervento. Quello è il
+numero.
+
+[00:06:02] Marta Galli: Perfetto. Grazie a tutti.
+
+[00:06:04] Sara Neri: Grazie, ciao.
+
+Fine della trascrizione.

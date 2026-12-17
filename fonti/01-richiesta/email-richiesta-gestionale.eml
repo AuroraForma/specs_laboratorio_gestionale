@@ -1,0 +1,69 @@
+From: Marta Galli <m.galli@acme.example>
+To: Davide Riva <d.riva@acme.example>
+Subject: I: R: gestionale assistenza
+Date: Tue, 17 Nov 2026 08:31:00 +0100
+Message-ID: <gestionale-3@acme.example>
+X-Nota: Documento fittizio per esercitazione =?utf-8?b?4oCT?= AuroraForma
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ciao Davide,
+
+aggiungo una cosa che mi ha scritto Roberto, così l'hai tutta in un posto.
+La mia richiesta è sotto.
+
+Marta
+
+-------- Messaggio inoltrato --------
+Da: Roberto Valli <r.valli@acme.example>
+Data: 16 novembre 2026, 18:02
+Oggetto: R: gestionale assistenza
+
+Marta, ok per il gestionale, ma con due paletti:
+- budget massimo 25.000 euro, e niente abbonamenti mensili a vita;
+- deve essere pronto entro il 31 marzo, perché ad aprile partono le visite
+  di primavera e non voglio ricominciare con i fogli di carta.
+Per il resto decidete voi.
+
+Roberto
+
+-------- Messaggio originale --------
+Da: Marta Galli <m.galli@acme.example>
+A: Davide Riva <d.riva@acme.example>
+Cc: Roberto Valli <r.valli@acme.example>
+Data: 12 novembre 2026, 9:14
+Oggetto: gestionale assistenza
+
+Ciao Davide,
+
+come ti dicevo a voce, ci serve un gestionale per l'assistenza sui nastri.
+Oggi va tutto con l'Excel condiviso, i rapportini di carta e il telefono, e
+non ne veniamo più fuori.
+
+Cosa ci serve, in breve:
+- l'elenco di tutti i nostri impianti presso i clienti (oltre 200), con lo
+  storico degli interventi di ciascuno;
+- le chiamate dei clienti, con chi ci va e quando;
+- un'app per gli 8 tecnici, per compilare il rapportino e farlo firmare al
+  cliente direttamente sul telefono;
+- il calendario delle manutenzioni programmate, con gli avvisi automatici;
+- le ore e i ricambi di ogni intervento, che Sara usa per le fatture.
+
+Deve essere semplice, i tecnici non hanno tempo. Sui fermi impianto dobbiamo
+essere sul posto in giornata, quindi il sistema deve aiutarci a non perdere
+le chiamate.
+
+Ti allego l'Excel degli interventi di quest'anno e l'estratto degli impianti
+dal vecchio programma. Le condizioni del servizio le trovi sul sito.
+
+Non so se deve funzionare anche senza internet, chiedilo ai tecnici.
+
+Grazie,
+Marta Galli
+Responsabile assistenza, ACME Srl
+
+Allegati: registro-interventi-2026.xlsx, elenco-impianti-export.csv
+
+--
+Documento fittizio per esercitazione – AuroraForma.

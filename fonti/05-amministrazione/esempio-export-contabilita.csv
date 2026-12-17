@@ -1,0 +1,8 @@
+# Documento fittizio per esercitazione – AuroraForma – file preparato a mano da Sara, ottobre 2026
+cod_cliente;data;descrizione;quantita;um;prezzo_unitario;rif_rapportino
+C0007;01/10/2026;Intervento tecnico Moretti - NT-2021-103;2,0;ore;58,00;2026/0371
+C0007;01/10/2026;Uscita;1;n;95,00;2026/0371
+C0012;08/10/2026;Visita programmata NT-2023-155;1;n;0,00;2026/0380
+C0012;08/10/2026;Visita programmata NT-2023-156;1;n;0,00;2026/0380
+C0003;22/10/2026;Visita programmata NT-2017-012;1;n;0,00;2026/0395
+C0003;22/10/2026;Olio catene OL-CAT;2;pz;16,00;2026/0395

@@ -1,0 +1,38 @@
+From: Sara Neri <s.neri@acme.example>
+To: Davide Riva <d.riva@acme.example>
+Subject: file per la =?utf-8?q?contabilit=C3=A0?=
+Date: Mon, 30 Nov 2026 11:20:00 +0100
+Message-ID: <gestionale-amm-1@acme.example>
+X-Nota: Documento fittizio per esercitazione =?utf-8?b?4oCT?= AuroraForma
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ciao Davide,
+
+come promesso dopo la riunione, ti scrivo cosa mi serve.
+
+1. Ogni mese, entro il giorno 3, un file con tutti gli interventi del mese
+   prima, da importare nel programma di contabilità. Le fatture le emetto
+   entro il 5.
+2. Il tracciato ufficiale l'ho chiesto al fornitore del programma, non mi
+   ha ancora risposto. Intanto ti allego il file che preparo io a mano: le
+   colonne sono quelle che importo oggi, ma il fornitore dice che nella
+   versione nuova cambiano.
+3. Il cliente va indicato con il nostro codice cliente (C0001...), non con
+   il nome: i nomi nell'Excel sono scritti in mille modi.
+4. Le visite programmate non si fatturano (sono nel canone), ma i ricambi
+   montati durante le visite sì.
+5. Un intervento non deve finire in fattura due volte. Quest'anno è successo
+   con Kappa ad aprile.
+
+Altra cosa: per le fatture mi serve sapere se l'impianto è in garanzia. Oggi
+lo chiedo a Marta ogni volta. La garanzia è di 24 mesi dall'installazione.
+
+Grazie,
+Sara
+
+Allegato: esempio-export-contabilita.csv
+
+--
+Documento fittizio per esercitazione – AuroraForma.

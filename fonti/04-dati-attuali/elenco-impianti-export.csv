@@ -1,0 +1,32 @@
+# Documento fittizio per esercitazione – AuroraForma – estratto dal vecchio programma, 30 righe su 214
+matricola;cliente;stabilimento;tipo;lunghezza_m;installato;contratto;ultima_visita
+NT-2017-011;Sigma Carta SpA;Valverde, via Roma 40;rulli;22;03/05/17;S;22/10/26
+NT-2017-012;Sigma Carta SpA;Valverde, via Roma 40;rulli;8;03/05/17;S;22/10/26
+NT-2018-020;Omega Bevande Srl;Borgo Nord, zona industriale;tapparelle;31;14/02/18;S;03/09/26
+NT-2018-021;Omega Bevande Srl;Borgo Nord, zona industriale;tapparelle;12;14/02/18;N;
+NT-2018-025;Rho Laterizi;Monte Alto;nastro gomma;45;30/09/18;S;11/03/25
+NT-2019-044;Delta Logistica Srl;Borgo Nord, magazzino;tapparelle;18;20/06/19;S;21/05/26
+NT-2019-045;Delta Logistica Srl;Borgo Nord, magazzino;tapparelle;9;20/06/19;S;21/05/26
+NT-2019-044;Delta Logistica;magazzino Borgo Nord;tapparelle;18;20/06/2019;S;
+NT-2019-050;Tau Farmaceutici;Piana;modulare;6;02/12/19;S;14/06/26
+NT-2020-077;Kappa Surgelati;Valverde, cella 2;modulare inox;14;10/01/20;S;16/04/26
+NT-2020-078;Kappa Surgelati;Valverde, cella 3;modulare inox;14;10/01/20;S;20/06/26
+NT-2020-081;Lambda Vetro;Monte Alto;rulli;27;05/05/20;N;
+NT-2020-090;Zeta Ceramiche;Piana;rulli;33;18/09/20;S;02/04/26
+NT-2021-102;Alfa Conserve Srl;Borgo Nord, via del Mulino 3;tapparelle;16;12/03/21;S;11/06/26
+NT-2021-103;Alfa Conserve Srl;Borgo Nord, via del Mulino 3;tapparelle;7;12/03/21;S;
+NT-2021-110;Epsilon Tessuti;Valverde;nastro gomma;11;07/07/21;S;19/05/26
+NT-2021-111;Epsilon Tessuti;Valverde;nastro gomma;11;07/07/21;S;19/05/26
+NT-2022-130;Beta Mangimi;Campo Lungo;nastro gomma;52;21/02/22;S;15/07/26
+NT-2022-131;Beta Mangimi;Campo Lungo;coclea;;21/02/22;S;15/07/26
+NT-2022-140;Iota Legno;Monte Alto;rulli;19;30/06/22;N;
+NT-2023-155;Delta Logistica Srl;Piana, polo logistico;tapparelle;40;15/03/23;S;08/10/26
+NT-2023-156;Delta Logistica Srl;Piana, polo logistico;tapparelle;40;15/03/23;S;08/10/26
+NT-2023-170;Omega Bevande Srl;Piana;tapparelle;25;01/09/23;S;
+NT-2024-188;Kappa Surgelati;Valverde, cella 4;modulare inox;10;22/01/24;S;16/04/26
+NT-2024-190;Sigma Carta SpA;Campo Lungo;rulli;15;10/04/24;S;30/09/26
+NT-2024-201;Tau Farmaceutici;Piana;modulare;4;05/11/24;S;14/06/26
+NT-2025-215;Nu Plastica;Valverde;nastro gomma;13;17/02/25;S;
+NT-2025-220;Rho Laterizi;Monte Alto;nastro gomma;60;09/06/25;S;
+NT-2026-231;Zeta Ceramiche;Piana;rulli;21;12/01/26;S;
+NT-2026-240;Alfa Conserve Srl;Borgo Nord, via del Mulino 3;tapparelle;14;;S;
